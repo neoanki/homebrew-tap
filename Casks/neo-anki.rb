@@ -1,11 +1,13 @@
 cask "neo-anki" do
-  version "0.4.0"
-  sha256 "6713a7da38031d368ab225c011e162c9a607242785da64631b3bc7bbea9d4380"
+  version "0.4.1"
+  sha256 "b76ccf0450692c903d6c89e3cdbb3c41d204abf58c9c14020caf99b1afb8ce5f"
 
   url "https://github.com/neoanki/neo-anki/releases/download/v#{version}/Neo-Anki-#{version}-mac-universal.dmg"
   name "Neo Anki"
   desc "Calm, extension-aware spaced-repetition workspace"
   homepage "https://github.com/neoanki/neo-anki"
+
+  depends_on :macos
 
   app "Neo Anki.app"
 
