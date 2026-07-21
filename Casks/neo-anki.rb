@@ -7,7 +7,7 @@ cask "neo-anki" do
   desc "Calm, extension-aware spaced-repetition workspace"
   homepage "https://github.com/neoanki/neo-anki"
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Neo Anki.app"
 
